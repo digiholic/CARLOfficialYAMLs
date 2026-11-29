@@ -95,8 +95,8 @@ Celeste (Open World):
   ################
   goal_area:
     # What Area must be cleared to gain access to the Epilogue and complete the game
-    the_summit_a: 0
-    the_summit_b: 50
+    the_summit_a: 50
+    the_summit_b: 0
     the_summit_c: 0
     core_a: 0
     core_b: 0
@@ -107,8 +107,8 @@ Celeste (Open World):
 
   lock_goal_area:
     # Determines whether your Goal Area will be locked until you receive your required Strawberries, or only the Epilogue
-    'false': 0
-    'true': 50
+    'false': 50
+    'true': 0
 
   goal_area_checkpointsanity:
     # Determines whether the Checkpoints in your Goal Area will be shuffled into the item pool (if Checkpointsanity is active)
@@ -121,7 +121,7 @@ Celeste (Open World):
     # You can define additional values between the minimum and maximum values.
     # Minimum value is 0
     # Maximum value is 202
-    50: 50
+    80: 50
     random: 0
     random-low: 0 # random value weighted towards lower values
     random-high: 0 # random value weighted towards higher values
@@ -133,7 +133,7 @@ Celeste (Open World):
     # You can define additional values between the minimum and maximum values.
     # Minimum value is 0
     # Maximum value is 100
-    80: 50
+    25: 50
     random: 0
     random-low: 0 # random value weighted towards lower values
     random-high: 0 # random value weighted towards higher values
@@ -190,8 +190,8 @@ Celeste (Open World):
 
   include_b_sides:
     # Determines whether the B-Side Levels will be included
-    'false': 0
-    'true': 50
+    'false': 50
+    'true': 0
 
   include_c_sides:
     # Determines whether the C-Side Levels will be included
