@@ -51,7 +51,7 @@ Hollow Knight:
     random-high: 0 # random value weighted towards higher values
     random-range-0-99: 0 # random value between 0 and 99
     disabled: 0 # equivalent to 0
-    normal: 50 # equivalent to 50
+    normal: 30 # equivalent to 50
     extreme: 0 # equivalent to 99
 
   accessibility:
@@ -241,8 +241,8 @@ Hollow Knight:
   RandomizeElevatorPass:
     # Adds an Elevator Pass item to the item pool, which is then required to use the large elevators connecting
     # City of Tears to the Forgotten Crossroads and Resting Grounds.
-    'false': 50
-    'true': 0
+    'false': 0
+    'true': 50
 
   PreciseMovement:
     # Places skips into logic which require extremely precise player movement, possibly without movement skills such as
@@ -332,9 +332,9 @@ Hollow Knight:
   Goal:
     # The goal required of you in order to complete your run in Archipelago.
     any: 0
-    hollowknight: 0
+    hollowknight: 50
     siblings: 0
-    radiance: 50
+    radiance: 0
     godhome: 0
     godhome_flower: 0
     grub_hunt: 0
