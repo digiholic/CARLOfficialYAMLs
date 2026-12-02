@@ -86,9 +86,9 @@ Resident Evil 2 Remake:
     # Standard: Most people should play on this.
     # Hardcore: Good luck, and thanks for testing deaths. Kappa
     # Assisted: ... Okay, fine. No judgment here. :)
-    standard: 50
+    standard: 0
     hardcore: 0
-    assisted: 0
+    assisted: 50
 
   unlocked_typewriters:
     # Specify the exact name of typewriters from the warp buttons in-game, as a YAML array.
@@ -114,8 +114,8 @@ Resident Evil 2 Remake:
     # 
     # False: Normal, don't start with extra heal items and packs of ammo.
     # True: Start with those helper items.
-    'false': 50
-    'true': 0
+    'false': 0
+    'true': 50
 
   starting_hip_pouches:
     # The number of hip pouches you want to start the game with, to a max of 6 (or 5 for Hardcore). 
@@ -124,11 +124,12 @@ Resident Evil 2 Remake:
     # You can define additional values between the minimum and maximum values.
     # Minimum value is 0
     # Maximum value is 6
+    2: 50
     random: 0
     random-low: 0 # random value weighted towards lower values
     random-high: 0 # random value weighted towards higher values
     random-range-0-6: 0 # random value between 0 and 6
-    disabled: 50 # equivalent to 0
+    disabled: 0 # equivalent to 0
     half: 0 # equivalent to 3
     all: 0 # equivalent to 6
 
