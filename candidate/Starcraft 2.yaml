@@ -80,8 +80,8 @@ Starcraft 2:
     # Off: No units are provided, the first unit must be obtained from the randomizer
     # Balanced: A unit that doesn't give the player too much power early on is given
     # Any Starter Unit: Any starter unit can be given
-    'off': 50
-    balanced: 0
+    'off': 0
+    balanced: 50
     any_starter_unit: 0
 
   required_tactics:
@@ -145,7 +145,7 @@ Starcraft 2:
     # You can define additional values between the minimum and maximum values.
     # Minimum value is 1
     # Maximum value is 195
-    12: 50
+    13: 50
     
   enabled_campaigns:
     # Determines which campaign's missions will be used.
@@ -218,8 +218,8 @@ Starcraft 2:
   two_start_positions:
     # If turned on and 'grid', 'hopscotch', or 'golden_path' mission orders are selected,
     # removes the first mission and allows both of the next two missions to be played from the start.
-    'false': 50
-    'true': 0
+    'false': 0
+    'true': 50
 
   selected_races:
     # Pick which factions' missions and items can be shuffled into the world.
@@ -295,7 +295,7 @@ Starcraft 2:
     # You can define additional values between the minimum and maximum values.
     # Minimum value is 3
     # Maximum value is 5
-    5: 50
+    3: 50
     
   generic_upgrade_missions:
     # Determines the percentage of missions in the mission order that must be completed before
@@ -320,10 +320,10 @@ Starcraft 2:
     # Auto In Build:  In No-Build missions, upgrades are unavailable as normal.
     # In all other missions, upgrades are automatically researched.
     # Always Auto:  Upgrades are automatically researched in all missions.
-    vanilla: 0
+    vanilla: 50
     auto_in_no_build: 0
     auto_in_build: 0
-    always_auto: 50
+    always_auto: 0
 
   generic_upgrade_research_speedup:
     # If turned on, the weapon and armor upgrades are researched more quickly if level 4 or higher is unlocked.
@@ -358,10 +358,10 @@ Starcraft 2:
     # resulting in 21 total items.
     # Bundle All:  All weapon and armor upgrades are one item per race,
     # resulting in 9 total items.
-    individual_items: 0
+    individual_items: 50
     bundle_weapon_and_armor: 0
     bundle_unit_class: 0
-    bundle_all: 50
+    bundle_all: 0
 
   ############
   # Kerrigan #
