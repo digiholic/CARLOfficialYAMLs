@@ -80,8 +80,8 @@ Starcraft 2:
     # Off: No units are provided, the first unit must be obtained from the randomizer
     # Balanced: A unit that doesn't give the player too much power early on is given
     # Any Starter Unit: Any starter unit can be given
-    'off': 50
-    balanced: 0
+    'off': 0
+    balanced: 50
     any_starter_unit: 0
 
   required_tactics:
@@ -145,7 +145,7 @@ Starcraft 2:
     # You can define additional values between the minimum and maximum values.
     # Minimum value is 1
     # Maximum value is 195
-    12: 50
+    13: 50
     
   enabled_campaigns:
     # Determines which campaign's missions will be used.
@@ -218,8 +218,8 @@ Starcraft 2:
   two_start_positions:
     # If turned on and 'grid', 'hopscotch', or 'golden_path' mission orders are selected,
     # removes the first mission and allows both of the next two missions to be played from the start.
-    'false': 50
-    'true': 0
+    'false': 0
+    'true': 50
 
   selected_races:
     # Pick which factions' missions and items can be shuffled into the world.
