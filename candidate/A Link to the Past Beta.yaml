@@ -442,7 +442,7 @@ A Link to the Past Beta:
 
   killable_thieves:
     # Makes Thieves killable.
-    'false': 5s0
+    'false': 50
     'true': 0
 
   wallmasters_stay_dead:
