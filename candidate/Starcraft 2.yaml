@@ -923,7 +923,7 @@ Starcraft 2:
     # Guarantees that these missions will not appear in the campaign
     # Doesn't apply to vanilla mission order.
     # It may be impossible to build a valid campaign if too many missions are excluded.
-    [Defense Missions]
+    [Defense Missions, "The Great Train Robbery"]
 
   #####################
   # Advanced Gameplay #
@@ -1195,6 +1195,12 @@ Starcraft 2:
   plando_items:
     # Generic items plando.
     []
+
+  played_races:
+    # This is a custom option created to allow the triggers below that picks a single race to be played to work.
+    protoss: 1
+    zerg: 1
+    terran: 1
 
 triggers:
   - option_name: played_races
