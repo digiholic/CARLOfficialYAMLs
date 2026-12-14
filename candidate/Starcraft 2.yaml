@@ -923,7 +923,7 @@ Starcraft 2:
     # Guarantees that these missions will not appear in the campaign
     # Doesn't apply to vanilla mission order.
     # It may be impossible to build a valid campaign if too many missions are excluded.
-    [Defense Missions, "The Great Train Robbery", "Planetfall"]
+    [Auto-Scroller Missions]
 
   #####################
   # Advanced Gameplay #
