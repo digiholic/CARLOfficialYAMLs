@@ -57,9 +57,24 @@ Hades:
     # (3) RoomWeaponBased gives items on every new room completed with a new weapon (so more locations than the 
     # original room based system).
     room_based: 0
-    score_based: 0
-    room_weapon_based: 50
+    score_based: 50
+    room_weapon_based: 0
 
+score_rewards_amount:
+    # When using score based system, this sets how many checks are available based on the score.
+    # Each room in hades gives "its depth" in score when completed, and each new check needs one more
+    # point to be unlocked (so check 10 needs 10 points, which can be obtained, for example,
+    # by completing rooms 5 and 6)
+    #
+    # You can define additional values between the minimum and maximum values.
+    # Minimum value is 72
+    # Maximum value is 400
+    150: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-72-400: 0 # random value between 72 and 400
+    
   keepsakesanity:
     # Shuffles NPCs' keepsakes into the item pool, and makes each keepsake location a check. 
     # For simplicity this does not affects Hades and Persephone.
