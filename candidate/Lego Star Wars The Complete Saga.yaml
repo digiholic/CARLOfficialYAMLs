@@ -1647,7 +1647,7 @@ requires:
     # Start with the specified amount of these items and don't place them in the world. Example: {Bomb: 1, Arrow: 3}
     # 
     # The game decides what the replacement items will be.
-    {'Score x4'}
+    {Progressive Score Multiplier: 2}
 
   start_hints:
     # Start with these item's locations prefilled into the ``!hint`` command.
